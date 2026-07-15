@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appliance Repair Services Dubai | Refrigerator, Washing Machine, Oven & More</title>
+  <meta name="description" content="Expert appliance repair in Dubai for refrigerators, washing machines, dryers, dishwashers, ovens, freezers, gas & electric stoves. Same-day service, certified technicians, warranty-backed repairs. Call +971 50 274 8629.">
+  <link rel="canonical" href="https://www.applianceservicecenter.com/services.html">
+  <meta property="og:title" content="Appliance Repair Services Dubai | Refrigerator, Washing Machine & More">
+  <meta property="og:description" content="Expert appliance repair services for refrigerators, washing machines, dryers, dishwashers, ovens, freezers, gas stoves & electric stoves. Same-day service in UAE.">
+  <meta property="og:image" content="https://www.applianceservicecenter.com/images/hero-bg.jpg">
+  <meta property="og:url" content="https://www.applianceservicecenter.com/services.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_AE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Appliance Repair Services Dubai | Refrigerator, Washing Machine & More">
+  <meta name="twitter:description" content="Expert appliance repair services for refrigerators, washing machines, dryers, dishwashers, ovens, freezers, gas stoves & electric stoves. Same-day service in UAE.">
+  <meta name="robots" content="index, follow">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    /* ============== PAGE HERO ============== */
+    /* page-hero styles moved to style.css (shared across all pages) */
+
+    /* ============== SERVICE QUICK NAV ============== */
+    .service-quick-nav {
+      position: sticky;
+      top: var(--header-h);
+      z-index: 999;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(16px) saturate(1.8);
+      border-bottom: 1px solid var(--border-medium);
+      padding: 0;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .service-quick-nav::-webkit-scrollbar { display: none; }
+    .service-quick-nav-inner {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      min-width: max-content;
+      padding: 0;
+    }
+    .service-quick-nav a {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 18px;
+      font-size: 13px;
+      font-weight: 600;
+      font-family: var(--font-heading);
+      color: var(--text-secondary);
+      border-right: 1px solid var(--border-dark);
+      transition: all var(--dur);
+      white-space: nowrap;
+    }
+    .service-quick-nav a:hover,
+    .service-quick-nav a.active {
+      color: var(--primary);
+      background: rgba(4,120,87,0.08);
+    }
+    .service-quick-nav a i { font-size: 14px; color: var(--primary); }
+
+    /* ============== SERVICE DETAIL SECTION ============== */
+    .service-detail {
+      padding: 80px 0;
+      position: relative;
+    }
+    .service-detail:nth-child(even) {
+      background: var(--bg-deep);
+    }
+    .service-detail:nth-child(odd) {
+      background: var(--bg-white);
+    }
+    .service-detail-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .service-detail-icon {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: rgba(4,120,87,0.05);
+      background-size: cover;
+      background-position: center;
+      border: 1px solid var(--border-dark);
+      border-radius: var(--r-xl);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 100px;
+      position: relative;
+      overflow: hidden;
+      transition: all var(--dur) var(--ease);
+    }
+    .service-detail-icon::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0.25) 100%);
+      border-radius: inherit;
+    }
+    .service-detail-icon i {
+      position: relative;
+      z-index: 1;
+      background: var(--grad-primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      filter: drop-shadow(0 0 30px rgba(4,120,87,0.35));
+      transition: all var(--dur);
+    }
+    .service-detail:hover .service-detail-icon {
+      border-color: rgba(4,120,87,0.3);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-glow);
+    }
+    .service-detail:hover .service-detail-icon i {
+      transform: scale(1.15);
+    }
+    .service-detail-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(4,120,87,0.08);
+      border: 1px solid rgba(4,120,87,0.2);
+      color: var(--primary);
+      padding: 5px 16px;
+      border-radius: var(--r-pill);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+      font-family: var(--font-heading);
+    }
+    .service-detail-title {
+      font-family: var(--font-heading);
+      font-size: 34px;
+      font-weight: 800;
+      color: var(--text-bright);
+      margin-bottom: 14px;
+      line-height: 1.15;
+      letter-spacing: -0.3px;
+    }
+    .service-detail-desc {
+      font-size: 16px;
+      color: var(--text-secondary);
+      line-height: 1.8;
+      margin-bottom: 24px;
+    }
+    .service-problems {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .service-problem {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      transition: all var(--dur);
+    }
+    .service-problem:hover { color: var(--text-primary); }
+    .service-problem i {
+      width: 24px;
+      color: var(--amber);
+      font-size: 12px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+    .service-ctas {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* ============== RESPONSIVE ============== */
+    @media (max-width: 900px) {
+      .page-hero h1 { font-size: 36px; }
+      .service-detail-grid { grid-template-columns: 1fr; gap: 32px; }
+      .service-detail-icon { aspect-ratio: 16 / 9; font-size: 70px; }
+      .service-detail-title { font-size: 26px; }
+      .service-detail { padding: 60px 0; }
+    }
+    @media (max-width: 768px) {
+      .service-quick-nav { top: var(--header-h); }
+      .service-quick-nav a { padding: 12px 14px; font-size: 12px; gap: 6px; }
+      .service-quick-nav-inner { justify-content: flex-start !important; }
+      .service-quick-nav a i { font-size: 12px; }
+      .service-detail-icon { font-size: 56px; }
+      .service-detail-desc { font-size: 15px !important; }
+      .service-problem { font-size: 13px !important; gap: 10px !important; }
+      .service-problem i { width: 20px !important; font-size: 11px !important; }
+      .service-detail-tag { font-size: 10px !important; padding: 4px 12px !important; }
+      .service-detail { padding: 50px 0 !important; }
+      .page-hero p[style] { font-size: 15px !important; }
+    }
+    @media (max-width: 480px) {
+      .page-hero h1 { font-size: 28px; }
+      .service-detail-grid { gap: 24px !important; }
+      .service-detail-title { font-size: 22px; }
+      .service-detail-desc { font-size: 14px !important; margin-bottom: 18px !important; }
+      .service-detail-icon { font-size: 40px; }
+      .service-detail { padding: 40px 0 !important; }
+      .service-problems { gap: 8px !important; margin-bottom: 20px !important; }
+      .service-problem { font-size: 12px !important; gap: 8px !important; }
+      .service-problem i { width: 18px !important; font-size: 10px !important; }
+      .service-ctas { flex-direction: column; }
+      .service-ctas .btn { width: 100%; justify-content: center; }
+      .service-quick-nav a { padding: 10px 10px; font-size: 11px; gap: 4px; }
+      .service-quick-nav a i { font-size: 10px; }
+      .page-hero p[style] { font-size: 14px !important; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <div class="topbar-item"><i class="fas fa-phone"></i><a href="tel:+971502748629">+971 50 274 8629</a></div>
+        <div class="topbar-item"><i class="fas fa-envelope"></i><a href="mailto:info@applianceservicecenter.com">info@applianceservicecenter.com</a></div>
+        <div class="topbar-item"><i class="fas fa-clock"></i><span>Mon–Sat: 8:00 AM – 8:00 PM</span></div>
+      </div>
+      <div class="topbar-right">
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="header" id="main-header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">ASC</div>
+        <div class="logo-text">
+          <span class="logo-name">Appliance Service Center</span>
+          <span class="logo-tagline">Expert Repair & Maintenance</span>
+        </div>
+      </a>
+
+      <nav class="nav" id="main-nav">
+        <div class="nav-item"><a href="index.html" class="nav-link">Home</a></div>
+        <div class="nav-item">
+          <a href="services.html" class="nav-link active">Services <i class="fas fa-chevron-down" style="font-size:10px"></i></a>
+          <div class="dropdown-menu">
+            <a href="#refrigerator"><i class="fas fa-snowflake"></i> &nbsp;Refrigerator</a>
+            <a href="#washing-machine"><i class="fas fa-tshirt"></i> &nbsp;Washing Machine</a>
+            <a href="#dryer"><i class="fas fa-wind"></i> &nbsp;Dryer</a>
+            <a href="#dishwasher"><i class="fas fa-soap"></i> &nbsp;Dishwasher</a>
+            <a href="#oven"><i class="fas fa-fire"></i> &nbsp;Oven</a>
+            <a href="#freezer"><i class="fas fa-thermometer-empty"></i> &nbsp;Freezer</a>
+            <a href="#coffee-machine"><i class="fas fa-mug-hot"></i> &nbsp;Coffee Machine</a>
+            <a href="#gas-stove"><i class="fas fa-fire-alt"></i> &nbsp;Gas Stove</a>
+            <a href="#electric-stove"><i class="fas fa-bolt"></i> &nbsp;Electric Stove</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="brands.html" class="nav-link">Brands <i class="fas fa-chevron-down" style="font-size:10px"></i></a>
+          <div class="dropdown-menu">
+            <a href="brands.html#bosch">Bosch</a>
+            <a href="brands.html#siemens">Siemens</a>
+            <a href="brands.html#miele">Miele</a>
+            <a href="brands.html#lg">LG</a>
+            <a href="brands.html#samsung">Samsung</a>
+            <a href="brands.html#whirlpool">Whirlpool</a>
+            <a href="brands.html">+ 14 More Brands</a>
+          </div>
+        </div>
+        <div class="nav-item"><a href="about.html" class="nav-link">About Us</a></div>
+        <div class="nav-item"><a href="contact.html" class="nav-link">Contact</a></div>
+      </nav>
+
+      <div class="header-right">
+        <a href="contact.html" class="btn btn-primary" style="padding:8px 16px;font-size:13px"><i class="fas fa-envelope"></i> Contact Us</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <h1>Our <span>Repair Services</span></h1>
+    <p style="color:var(--text-secondary);font-size:17px;margin-bottom:16px">Expert repair for all major home appliances — fast, reliable, and affordable</p>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="separator"><i class="fas fa-chevron-right"></i></span>
+      <span class="current">Services</span>
+    </nav>
+  </div>
+</section>
+
+<!-- STICKY QUICK NAV -->
+<nav class="service-quick-nav" id="service-quick-nav">
+  <div class="container" style="padding:0;max-width:100%;">
+    <div class="service-quick-nav-inner" style="justify-content:center;">
+      <a href="#refrigerator"><i class="fas fa-snowflake"></i> Refrigerator</a>
+      <a href="#washing-machine"><i class="fas fa-tshirt"></i> Washing Machine</a>
+      <a href="#dryer"><i class="fas fa-wind"></i> Dryer</a>
+      <a href="#dishwasher"><i class="fas fa-soap"></i> Dishwasher</a>
+      <a href="#oven"><i class="fas fa-fire"></i> Oven</a>
+      <a href="#freezer"><i class="fas fa-thermometer-empty"></i> Freezer</a>
+      <a href="#coffee-machine"><i class="fas fa-mug-hot"></i> Coffee Machine</a>
+      <a href="#gas-stove"><i class="fas fa-fire-alt"></i> Gas Stove</a>
+      <a href="#electric-stove"><i class="fas fa-bolt"></i> Electric Stove</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ==================== REFRIGERATOR ==================== -->
+<section class="service-detail" id="refrigerator">
+  <div class="container">
+    <div class="service-detail-grid">
+      <div class="service-detail-icon" style="background-image:url('images/refrigerator.webp')"><i class="fas fa-snowflake"></i></div>
+      <div>
+        <span class="service-detail-tag"><i class="fas fa-wrench"></i> Refrigerator Repair</span>
+        <h2 class="service-detail-title">Professional Refrigerator Repair Services</h2>
+        <p class="service-detail-desc">From cooling failures and compressor issues to faulty thermostats and door seal problems — our certified technicians diagnose and fix all refrigerator brands including Bosch, Siemens, LG, Samsung, Whirlpool, Miele, and more.</p>
+        <div class="service-problems">
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Not cooling or insufficient cooling</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Compressor not running or overheating</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Water leaking inside or outside</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Ice maker not working</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Strange noises or vibrations</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Faulty thermostat or temperature fluctuations</div>
+        </div>
+        <div class="service-ctas">
+          <a href="tel:+971502748629" class="btn btn-primary"><i class="fas fa-phone"></i> Call Now</a>
+          <a href="https://wa.me/971502748629" class="btn btn-whatsapp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          <a href="contact.html" class="btn btn-ghost"><i class="fas fa-calendar-check"></i> Book Online</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== WASHING MACHINE ==================== -->
+<section class="service-detail" id="washing-machine">
+  <div class="container">
+    <div class="service-detail-grid">
+      <div class="service-detail-content">
+        <span class="service-detail-tag"><i class="fas fa-wrench"></i> Washing Machine Repair</span>
+        <h2 class="service-detail-title">Expert Washing Machine Repair & Maintenance</h2>
+        <p class="service-detail-desc">Front-load, top-load, and washer-dryer combos — our technicians handle all types, brands, and models. We service Bosch, Siemens, LG, Samsung, Whirlpool, Indesit, Miele, Electrolux, AEG, Candy, Beko, and more with genuine spare parts.</p>
+        <div class="service-problems">
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Drum not spinning or rotating</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Water not draining or filling</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Excessive vibration or shaking</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Motor not working or burning smell</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Error codes on display</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Door lock or latch issues</div>
+        </div>
+        <div class="service-ctas">
+          <a href="tel:+971502748629" class="btn btn-primary"><i class="fas fa-phone"></i> Call Now</a>
+          <a href="https://wa.me/971502748629" class="btn btn-whatsapp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          <a href="contact.html" class="btn btn-ghost"><i class="fas fa-calendar-check"></i> Book Online</a>
+        </div>
+      </div>
+      <div class="service-detail-icon" style="background-image:url('images/washing-machine.webp')"><i class="fas fa-tshirt"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== DRYER ==================== -->
+<section class="service-detail" id="dryer">
+  <div class="container">
+    <div class="service-detail-grid">
+      <div class="service-detail-icon" style="background-image:url('images/dryer.webp')"><i class="fas fa-wind"></i></div>
+      <div>
+        <span class="service-detail-tag"><i class="fas fa-wrench"></i> Dryer Repair</span>
+        <h2 class="service-detail-title">Reliable Dryer Repair Services</h2>
+        <p class="service-detail-desc">Whether it's a vented, condenser, or heat pump dryer, our team has the expertise to fix it. We repair all major brands including Bosch, Siemens, Miele, LG, Samsung, Whirlpool, AEG, Electrolux, Beko, and Candy with fast turnaround times.</p>
+        <div class="service-problems">
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Not heating or insufficient heat</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Drum not tumbling</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Takes too long to dry</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Loud squeaking or grinding noises</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Broken belt or drum bearing</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Overheating or shutting off mid-cycle</div>
+        </div>
+        <div class="service-ctas">
+          <a href="tel:+971502748629" class="btn btn-primary"><i class="fas fa-phone"></i> Call Now</a>
+          <a href="https://wa.me/971502748629" class="btn btn-whatsapp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          <a href="contact.html" class="btn btn-ghost"><i class="fas fa-calendar-check"></i> Book Online</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== DISHWASHER ==================== -->
+<section class="service-detail" id="dishwasher">
+  <div class="container">
+    <div class="service-detail-grid">
+      <div class="service-detail-content">
+        <span class="service-detail-tag"><i class="fas fa-wrench"></i> Dishwasher Repair</span>
+        <h2 class="service-detail-title">Complete Dishwasher Repair & Service</h2>
+        <p class="service-detail-desc">From drainage problems to spray arm failures, our technicians handle all dishwasher repairs with precision. We service Bosch, Siemens, Miele, LG, Samsung, Whirlpool, Indesit, Electrolux, AEG, Candy, Beko, Teka, Zanussi, Maytag, and Gaggenau.</p>
+        <div class="service-problems">
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Not cleaning dishes properly</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Water not draining</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Leaking water from door</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Not starting or mid-cycle stop</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Spray arm not rotating</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Faulty control board or error codes</div>
+        </div>
+        <div class="service-ctas">
+          <a href="tel:+971502748629" class="btn btn-primary"><i class="fas fa-phone"></i> Call Now</a>
+          <a href="https://wa.me/971502748629" class="btn btn-whatsapp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          <a href="contact.html" class="btn btn-ghost"><i class="fas fa-calendar-check"></i> Book Online</a>
+        </div>
+      </div>
+      <div class="service-detail-icon" style="background-image:url('images/dishwasher.webp')"><i class="fas fa-soap"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== OVEN ==================== -->
+<section class="service-detail" id="oven">
+  <div class="container">
+    <div class="service-detail-grid">
+      <div class="service-detail-icon" style="background-image:url('images/oven.webp')"><i class="fas fa-fire"></i></div>
+      <div>
+        <span class="service-detail-tag"><i class="fas fa-wrench"></i> Oven Repair</span>
+        <h2 class="service-detail-title">Professional Oven Repair Specialists</h2>
+        <p class="service-detail-desc">Conventional, fan-assisted, steam, and built-in ovens — we repair them all. Our experts work on Bosch, Siemens, Miele, Samsung, Whirlpool, Indesit, Electrolux, AEG, Beko, Teka, Gaggenau, and Panasonic ovens using only genuine parts.</p>
+        <div class="service-problems">
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Oven not heating or uneven heating</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Faulty thermostat or temperature sensor</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Door not closing or sealing properly</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Control board or display malfunction</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Fan not working or noisy</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Self-cleaning cycle issues</div>
+        </div>
+        <div class="service-ctas">
+          <a href="tel:+971502748629" class="btn btn-primary"><i class="fas fa-phone"></i> Call Now</a>
+          <a href="https://wa.me/971502748629" class="btn btn-whatsapp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          <a href="contact.html" class="btn btn-ghost"><i class="fas fa-calendar-check"></i> Book Online</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FREEZER ==================== -->
+<section class="service-detail" id="freezer">
+  <div class="container">
+    <div class="service-detail-grid">
+      <div class="service-detail-content">
+        <span class="service-detail-tag"><i class="fas fa-wrench"></i> Freezer Repair</span>
+        <h2 class="service-detail-title">Expert Freezer Repair & Diagnostics</h2>
+        <p class="service-detail-desc">Chest freezers, upright freezers, and built-in freezer drawers — our team provides comprehensive repair services for all types. We service Bosch, Siemens, LG, Samsung, Whirlpool, Electrolux, Hitachi, Panasonic, Toshiba, Daewoo, Gibson, and Zanussi freezers.</p>
+        <div class="service-problems">
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Not freezing or temperature too warm</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Excessive frost or ice buildup</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Compressor running constantly</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Defrost system failure</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Strange noises or clicking sounds</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Door seal or gasket damage</div>
+        </div>
+        <div class="service-ctas">
+          <a href="tel:+971502748629" class="btn btn-primary"><i class="fas fa-phone"></i> Call Now</a>
+          <a href="https://wa.me/971502748629" class="btn btn-whatsapp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          <a href="contact.html" class="btn btn-ghost"><i class="fas fa-calendar-check"></i> Book Online</a>
+        </div>
+      </div>
+      <div class="service-detail-icon" style="background-image:url('images/freezer.webp')"><i class="fas fa-thermometer-empty"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== COFFEE MACHINE ==================== -->
+<section class="service-detail" id="coffee-machine">
+  <div class="container">
+    <div class="service-detail-grid">
+      <div class="service-detail-content">
+        <span class="service-detail-tag"><i class="fas fa-wrench"></i> Coffee Machine Repair</span>
+        <h2 class="service-detail-title">Coffee Machine Repair</h2>
+        <p class="service-detail-desc">Expert coffee machine repair services across Dubai, Abu Dhabi, Sharjah & Ajman. Our technicians are trained to diagnose and fix all types of coffee machine problems efficiently.</p>
+        <div class="service-problems">
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Brewing problems</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Pump faults</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Leakage repairs</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Grinder issues</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Descaling service</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Control panel repairs</div>
+        </div>
+        <div class="service-ctas">
+          <a href="tel:+971502748629" class="btn btn-primary"><i class="fas fa-phone"></i> Call Now</a>
+          <a href="https://wa.me/971502748629" class="btn btn-whatsapp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          <a href="contact.html" class="btn btn-ghost"><i class="fas fa-calendar-check"></i> Book Online</a>
+        </div>
+      </div>
+      <div class="service-detail-icon" style="background-image:url('images/coffee-machine.jpg')"><i class="fas fa-mug-hot"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== GAS STOVE ==================== -->
+<section class="service-detail" id="gas-stove">
+  <div class="container">
+    <div class="service-detail-grid">
+      <div class="service-detail-icon" style="background-image:url('images/gas-stove.webp')"><i class="fas fa-fire-alt"></i></div>
+      <div>
+        <span class="service-detail-tag"><i class="fas fa-wrench"></i> Gas Stove Repair</span>
+        <h2 class="service-detail-title">Safe & Reliable Gas Stove Repair</h2>
+        <p class="service-detail-desc">Gas safety is our priority. Our certified technicians handle all gas stove repairs with the highest safety standards. We service Bosch, Siemens, Teka, Beko, Whirlpool, Indesit, Electrolux, Daewoo, Gaggenau, and all other major brands with gas certification.</p>
+        <div class="service-problems">
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Burner not lighting or sparking</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Uneven or weak flame</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Gas smell or suspected leak</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Knobs stuck or broken</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Ignition system not working</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Flame safety valve issues</div>
+        </div>
+        <div class="service-ctas">
+          <a href="tel:+971502748629" class="btn btn-primary"><i class="fas fa-phone"></i> Call Now</a>
+          <a href="https://wa.me/971502748629" class="btn btn-whatsapp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          <a href="contact.html" class="btn btn-ghost"><i class="fas fa-calendar-check"></i> Book Online</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ELECTRIC STOVE ==================== -->
+<section class="service-detail" id="electric-stove">
+  <div class="container">
+    <div class="service-detail-grid">
+      <div class="service-detail-content">
+        <span class="service-detail-tag"><i class="fas fa-wrench"></i> Electric Stove Repair</span>
+        <h2 class="service-detail-title">Complete Electric Stove Repair Services</h2>
+        <p class="service-detail-desc">Ceramic, induction, and coil-top electric stoves — our experts have the knowledge and tools to fix them all. We service Bosch, Siemens, Samsung, Whirlpool, Electrolux, Beko, Teka, AEG, Miele, Hitachi, Panasonic, and Toshiba electric stoves with precision.</p>
+        <div class="service-problems">
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Heating element not working</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Induction hob not detecting pans</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Touch controls unresponsive</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Cracked or broken glass top</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Overheating or shutting off</div>
+          <div class="service-problem"><i class="fas fa-exclamation-triangle"></i> Wiring or electrical connection faults</div>
+        </div>
+        <div class="service-ctas">
+          <a href="tel:+971502748629" class="btn btn-primary"><i class="fas fa-phone"></i> Call Now</a>
+          <a href="https://wa.me/971502748629" class="btn btn-whatsapp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          <a href="contact.html" class="btn btn-ghost"><i class="fas fa-calendar-check"></i> Book Online</a>
+        </div>
+      </div>
+      <div class="service-detail-icon" style="background-image:url('images/electric-stove.webp')"><i class="fas fa-bolt"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <div class="container">
+    <h2>Need Appliance Repair? We're Here to Help!</h2>
+    <p>Same-day service available for most appliances. Call us now or book online for a free diagnosis.</p>
+    <div class="cta-buttons">
+      <a href="tel:+971502748629" class="btn btn-white"><i class="fas fa-phone"></i> Call Now: +971 50 274 8629</a>
+      <a href="https://wa.me/971502748629" class="btn" style="background:rgba(255,255,255,0.15);color:#fff;border-color:rgba(255,255,255,0.35);" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+      <a href="contact.html" class="btn" style="background:rgba(255,255,255,0.15);color:#fff;border-color:rgba(255,255,255,0.35);"><i class="fas fa-calendar-check"></i> Book Online</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo" style="color:#fff">
+          <div class="logo-icon">ASC</div>
+          <div class="logo-text">
+            <span class="logo-name" style="color:#000">Appliance Service Center</span>
+            <span class="logo-tagline">Expert Repair & Maintenance</span>
+          </div>
+        </a>
+        <p class="footer-brand-desc">Your trusted partner for all home appliance repairs. Certified technicians, genuine parts, and guaranteed satisfaction since 2009.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-col-title">Quick Links</div>
+        <div class="footer-links">
+          <a href="index.html"><i class="fas fa-chevron-right"></i> Home</a>
+          <a href="services.html"><i class="fas fa-chevron-right"></i> Services</a>
+          <a href="brands.html"><i class="fas fa-chevron-right"></i> Brands</a>
+          <a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a>
+          <a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a>
+          <a href="contact.html#contact-form"><i class="fas fa-chevron-right"></i> Get a Quote</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-col-title">Our Services</div>
+        <div class="footer-links">
+          <a href="#refrigerator"><i class="fas fa-chevron-right"></i> Refrigerator Repair</a>
+          <a href="#washing-machine"><i class="fas fa-chevron-right"></i> Washing Machine</a>
+          <a href="#dryer"><i class="fas fa-chevron-right"></i> Dryer Repair</a>
+          <a href="#dishwasher"><i class="fas fa-chevron-right"></i> Dishwasher</a>
+          <a href="#oven"><i class="fas fa-chevron-right"></i> Oven Repair</a>
+          <a href="#freezer"><i class="fas fa-chevron-right"></i> Freezer Repair</a>
+          <a href="#coffee-machine"><i class="fas fa-chevron-right"></i> Coffee Machine</a>
+          <a href="#gas-stove"><i class="fas fa-chevron-right"></i> Gas Stove</a>
+          <a href="#electric-stove"><i class="fas fa-chevron-right"></i> Electric Stove</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-col-title">Contact Us</div>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><div>123 Service Center Road, Dubai, UAE</div></div>
+        <div class="footer-contact-item"><i class="fas fa-phone"></i><div><a href="tel:+971502748629" style="color:var(--text-secondary)">+971 50 274 8629</a></div></div>
+        <div class="footer-contact-item"><i class="fab fa-whatsapp"></i><div><a href="https://wa.me/971502748629" style="color:var(--whatsapp)" target="_blank" rel="noopener">+971 50 274 8629 (WhatsApp)</a></div></div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i><div><a href="mailto:info@applianceservicecenter.com" style="color:var(--text-secondary)">info@applianceservicecenter.com</a></div></div>
+        <div class="footer-contact-item"><i class="fas fa-clock"></i><div>Mon–Sat: 8:00 AM – 8:00 PM<br><small style="color:var(--text-muted)">Sunday: Emergency Only</small></div></div>
+      </div>
+    </div>
+
+
+    <div class="footer-bottom">
+      <div>&copy; <span id="year">2026</span> Appliance Service Center. All Rights Reserved.</div>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating Buttons -->
+<div class="float-call">
+  <a href="tel:+971502748629" aria-label="Call Now">
+    <i class="fas fa-phone"></i>
+  </a>
+</div>
+<div class="float-whatsapp">
+  <a href="https://wa.me/971502748629" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+<!-- Back to Top -->
+<button class="back-to-top" id="back-to-top" aria-label="Back to top">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- MAIN JS -->
+<script>
+// ========== HAMBURGER ==========
+const hamburger = document.getElementById('hamburger');
+const nav = document.getElementById('main-nav');
+hamburger.addEventListener('click', () => {
+  nav.classList.toggle('open');
+  hamburger.classList.toggle('active');
+  document.body.classList.toggle('nav-open');
+});
+document.addEventListener('click', (e) => {
+  if (!hamburger.contains(e.target) && !nav.contains(e.target)) {
+    nav.classList.remove('open');
+    hamburger.classList.remove('active');
+    document.body.classList.remove('nav-open');
+  }
+});
+
+// ========== HEADER SCROLL ==========
+const header = document.getElementById('main-header');
+window.addEventListener('scroll', () => {
+  header.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// ========== STICKY QUICK NAV ACTIVE STATE ==========
+const quickLinks = document.querySelectorAll('.service-quick-nav a');
+const sections = document.querySelectorAll('.service-detail');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(sec => {
+    const top = sec.offsetTop - 150;
+    if (window.scrollY >= top) current = sec.id;
+  });
+  quickLinks.forEach(link => {
+    link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+  });
+});
+
+// ========== SCROLL REVEAL ==========
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.style.animation = 'fadeInUp 0.6s ease forwards';
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.15 });
+
+document.querySelectorAll('.service-detail-grid').forEach((el, i) => {
+  el.style.opacity = '0';
+  el.style.animationDelay = (i * 0.1) + 's';
+  revealObserver.observe(el);
+});
+
+// ========== DYNAMIC YEAR ==========
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// ========== BACK TO TOP ==========
+const backToTopBtn = document.getElementById('back-to-top');
+window.addEventListener('scroll', () => {
+  backToTopBtn.classList.toggle('visible', window.scrollY > 500);
+});
+backToTopBtn.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+</script>
+
+</body>
+</html>
