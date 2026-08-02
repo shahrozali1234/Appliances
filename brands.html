@@ -34,6 +34,9 @@
       text-align: center;
       transition: all var(--dur) var(--ease);
       cursor: pointer;
+      display: block;
+      text-decoration: none;
+      color: inherit;
     }
     .brand-full-card:hover {
       border-color: rgba(99,102,241,0.4);
@@ -44,16 +47,6 @@
     .brand-full-flag { display: flex; align-items: center; justify-content: center; height: 48px; margin-bottom: 12px; }
     .brand-full-flag img { max-height: 42px; max-width: 120px; object-fit: contain; }
     .brand-logo-fallback { font-size: 28px; font-weight: 800; color: var(--text-bright); opacity: 0.4; }
-
-    /* Modal */
-    .brand-modal { display: none; position: fixed; z-index: 9999; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); backdrop-filter: blur(6px); justify-content: center; align-items: center; padding: 20px; }
-    .brand-modal.open { display: flex; }
-    .brand-modal-content { background: var(--bg-card); border: 1px solid var(--border-dark); border-radius: var(--r-lg); padding: 40px; max-width: 420px; width: 100%; text-align: center; position: relative; animation: fadeInUp 0.3s ease; }
-    .brand-modal-content img { max-width: 220px; max-height: 100px; object-fit: contain; margin-bottom: 20px; }
-    .brand-modal-content h3 { font-family: var(--font-heading); font-size: 22px; color: var(--text-bright); margin-bottom: 6px; }
-    .brand-modal-content p { font-size: 14px; color: var(--text-muted); margin-bottom: 4px; }
-    .brand-modal-close { position: absolute; top: 12px; right: 16px; font-size: 28px; color: var(--text-muted); cursor: pointer; background: none; border: none; line-height: 1; padding: 4px 8px; }
-    .brand-modal-close:hover { color: var(--text-bright); }
     .brand-full-name {
       font-family: var(--font-heading);
       font-size: 20px;
@@ -92,8 +85,6 @@
       .brand-full-card { padding: 20px 14px !important; }
       .brand-full-flag { height: 34px !important; margin-bottom: 6px !important; }
       .brand-full-flag img { max-height: 28px !important; max-width: 80px !important; }
-      .brand-modal-content { padding: 28px 20px !important; }
-      .brand-modal-content img { max-width: 160px !important; max-height: 70px !important; }
       .brand-full-name { font-size: 16px !important; }
       .brand-full-origin { font-size: 11px !important; margin-bottom: 8px !important; }
       .brand-appliance-tag { font-size: 10px !important; padding: 3px 7px !important; }
@@ -174,8 +165,7 @@
       <p class="section-subtitle">Our certified technicians are trained to repair appliances from all major global brands using genuine spare parts.</p>
     </div>
     <div class="brand-full-grid">
-      <div class="brand-full-card" id="aeg">
-        <span class="brand-full-flag"><img src="images/logos/aeg.svg" alt="AEG" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">A</span></span>
+<a class="brand-full-card" href="aeg.html">
         <div class="brand-full-name">AEG</div>
         <div class="brand-full-origin">Germany</div>
         <div class="brand-appliances">
@@ -184,20 +174,9 @@
           <span class="brand-appliance-tag">Dishwasher</span>
           <span class="brand-appliance-tag">Oven</span>
         </div>
-      </div>
-      <div class="brand-full-card" id="ariston">
-        <span class="brand-full-flag"><img src="images/logos/ariston.svg" alt="Ariston" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">A</span></span>
-        <div class="brand-full-name">Ariston</div>
-        <div class="brand-full-origin">Italy</div>
-        <div class="brand-appliances">
-          <span class="brand-appliance-tag">Washing Machine</span>
-          <span class="brand-appliance-tag">Dryer</span>
-          <span class="brand-appliance-tag">Dishwasher</span>
-          <span class="brand-appliance-tag">Oven</span>
-        </div>
-      </div>
-      <div class="brand-full-card" id="beko">
-        <span class="brand-full-flag"><img src="images/logos/beko.svg" alt="Beko" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">B</span></span>
+      </a>
+      <a class="brand-full-card" href="beko.html">
+        <span class="brand-full-flag"><img src="images/logos/beko.svg" alt="Beko" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'><span class="brand-logo-fallback" style="display:none">B</span></span>
         <div class="brand-full-name">Beko</div>
         <div class="brand-full-origin">Turkey</div>
         <div class="brand-appliances">
@@ -206,10 +185,9 @@
           <span class="brand-appliance-tag">Dishwasher</span>
           <span class="brand-appliance-tag">Oven</span>
         </div>
-      </div>
-
-      <div class="brand-full-card" id="bosch">
-        <span class="brand-full-flag"><img src="images/logos/bosch.svg" alt="Bosch" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">B</span></span>
+      </a>
+      <a class="brand-full-card" href="bosch.html">
+        <span class="brand-full-flag"><img src="images/logos/bosch.svg" alt="Bosch" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'><span class="brand-logo-fallback" style="display:none">B</span></span>
         <div class="brand-full-name">Bosch</div>
         <div class="brand-full-origin">Germany</div>
         <div class="brand-appliances">
@@ -218,9 +196,9 @@
           <span class="brand-appliance-tag">Dishwasher</span>
           <span class="brand-appliance-tag">Oven</span>
         </div>
-      </div>
-      <div class="brand-full-card" id="candy">
-        <span class="brand-full-flag"><img src="images/logos/candy.svg" alt="Candy" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">C</span></span>
+      </a>
+      <a class="brand-full-card" href="candy.html">
+        <span class="brand-full-flag"><img src="images/logos/candy.svg" alt="Candy" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'><span class="brand-logo-fallback" style="display:none">C</span></span>
         <div class="brand-full-name">Candy</div>
         <div class="brand-full-origin">Italy</div>
         <div class="brand-appliances">
@@ -229,9 +207,9 @@
           <span class="brand-appliance-tag">Dryer</span>
           <span class="brand-appliance-tag">Dishwasher</span>
         </div>
-      </div>
-      <div class="brand-full-card" id="daewoo">
-        <span class="brand-full-flag"><img src="images/logos/daewoo.svg" alt="Daewoo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">D</span></span>
+      </a>
+      <a class="brand-full-card" href="daewoo.html">
+        <span class="brand-full-flag"><img src="images/logos/daewoo.svg" alt="Daewoo" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'><span class="brand-logo-fallback" style="display:none">D</span></span>
         <div class="brand-full-name">Daewoo</div>
         <div class="brand-full-origin">South Korea</div>
         <div class="brand-appliances">
@@ -240,20 +218,9 @@
           <span class="brand-appliance-tag">Gas Stove</span>
           <span class="brand-appliance-tag">Freezer</span>
         </div>
-      </div>
-      <div class="brand-full-card" id="delonghi">
-        <span class="brand-full-flag"><img src="images/logos/delonghi.svg" alt="Delonghi" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">D</span></span>
-        <div class="brand-full-name">Delonghi</div>
-        <div class="brand-full-origin">Italy</div>
-        <div class="brand-appliances">
-          <span class="brand-appliance-tag">Oven</span>
-          <span class="brand-appliance-tag">Coffee Machine</span>
-          <span class="brand-appliance-tag">Gas Stove</span>
-          <span class="brand-appliance-tag">Dishwasher</span>
-        </div>
-      </div>
-      <div class="brand-full-card" id="electrolux">
-        <span class="brand-full-flag"><img src="images/logos/electrolux.svg" alt="Electrolux" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">E</span></span>
+      </a>
+      <a class="brand-full-card" href="electrolux.html">
+        <span class="brand-full-flag"><img src="images/logos/electrolux.svg" alt="Electrolux" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'><span class="brand-logo-fallback" style="display:none">E</span></span>
         <div class="brand-full-name">Electrolux</div>
         <div class="brand-full-origin">Sweden</div>
         <div class="brand-appliances">
@@ -262,9 +229,20 @@
           <span class="brand-appliance-tag">Dryer</span>
           <span class="brand-appliance-tag">Oven</span>
         </div>
-      </div>
-      <div class="brand-full-card" id="gibson">
-        <span class="brand-full-flag"><img src="images/logos/gibson.svg" alt="Gibson" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">G</span></span>
+      </a>
+      <a class="brand-full-card" href="gaggenau.html">
+        <span class="brand-full-flag"><img src="images/logos/gaggenau.svg" alt="Gaggenau" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'><span class="brand-logo-fallback" style="display:none">G</span></span>
+        <div class="brand-full-name">Gaggenau</div>
+        <div class="brand-full-origin">Germany</div>
+        <div class="brand-appliances">
+          <span class="brand-appliance-tag">Oven</span>
+          <span class="brand-appliance-tag">Cooker Hood</span>
+          <span class="brand-appliance-tag">Refrigerator</span>
+          <span class="brand-appliance-tag">Wine Cooler</span>
+        </div>
+      </a>
+      <a class="brand-full-card" href="gibson.html">
+        <span class="brand-full-flag"><img src="images/logos/gibson.svg" alt="Gibson" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'><span class="brand-logo-fallback" style="display:none">G</span></span>
         <div class="brand-full-name">Gibson</div>
         <div class="brand-full-origin">USA</div>
         <div class="brand-appliances">
@@ -273,21 +251,8 @@
           <span class="brand-appliance-tag">Washing Machine</span>
           <span class="brand-appliance-tag">Dryer</span>
         </div>
-      </div>
-
-      <div class="brand-full-card" id="gorenje">
-        <span class="brand-full-flag"><img src="images/logos/gorenje.svg" alt="Gorenje" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">G</span></span>
-        <div class="brand-full-name">Gorenje</div>
-        <div class="brand-full-origin">Slovenia</div>
-        <div class="brand-appliances">
-          <span class="brand-appliance-tag">Refrigerator</span>
-          <span class="brand-appliance-tag">Washing Machine</span>
-          <span class="brand-appliance-tag">Oven</span>
-          <span class="brand-appliance-tag">Dishwasher</span>
-        </div>
-      </div>
-      <div class="brand-full-card" id="hitachi">
-        <span class="brand-full-flag"><img src="images/logos/hitachi.svg" alt="Hitachi" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">H</span></span>
+      </a>
+      <a class="brand-full-card" href="hitachi.html">
         <div class="brand-full-name">Hitachi</div>
         <div class="brand-full-origin">Japan</div>
         <div class="brand-appliances">
@@ -296,20 +261,20 @@
           <span class="brand-appliance-tag">Freezer</span>
           <span class="brand-appliance-tag">Dishwasher</span>
         </div>
-      </div>
-      <div class="brand-full-card" id="kenwood">
-        <span class="brand-full-flag"><img src="images/logos/kenwood.svg" alt="Kenwood" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">K</span></span>
-        <div class="brand-full-name">Kenwood</div>
-        <div class="brand-full-origin">United Kingdom</div>
+      </a>
+      <a class="brand-full-card" href="indesit.html">
+        <span class="brand-full-flag"><img src="images/logos/indesit.svg" alt="Indesit" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'><span class="brand-logo-fallback" style="display:none">I</span></span>
+        <div class="brand-full-name">Indesit</div>
+        <div class="brand-full-origin">Italy</div>
         <div class="brand-appliances">
           <span class="brand-appliance-tag">Washing Machine</span>
           <span class="brand-appliance-tag">Dryer</span>
           <span class="brand-appliance-tag">Dishwasher</span>
           <span class="brand-appliance-tag">Refrigerator</span>
         </div>
-      </div>
-      <div class="brand-full-card" id="lg">
-        <span class="brand-full-flag"><img src="images/logos/lg.svg" alt="LG" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">L</span></span>
+      </a>
+      <a class="brand-full-card" href="lg.html">
+        <span class="brand-full-flag"><img src="images/logos/lg.svg" alt="LG" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'><span class="brand-logo-fallback" style="display:none">L</span></span>
         <div class="brand-full-name">LG</div>
         <div class="brand-full-origin">South Korea</div>
         <div class="brand-appliances">
@@ -318,9 +283,20 @@
           <span class="brand-appliance-tag">Dryer</span>
           <span class="brand-appliance-tag">Dishwasher</span>
         </div>
-      </div>
-      <div class="brand-full-card" id="miele">
-        <span class="brand-full-flag"><img src="images/logos/miele.svg" alt="Miele" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">M</span></span>
+      </a>
+      <a class="brand-full-card" href="maytag.html">
+        <span class="brand-full-flag"><img src="images/logos/maytag.svg" alt="Maytag" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'><span class="brand-logo-fallback" style="display:none">M</span></span>
+        <div class="brand-full-name">Maytag</div>
+        <div class="brand-full-origin">USA</div>
+        <div class="brand-appliances">
+          <span class="brand-appliance-tag">Washing Machine</span>
+          <span class="brand-appliance-tag">Dryer</span>
+          <span class="brand-appliance-tag">Dishwasher</span>
+          <span class="brand-appliance-tag">Refrigerator</span>
+        </div>
+      </a>
+      <a class="brand-full-card" href="miele.html">
+        <span class="brand-full-flag"><img src="images/logos/miele.svg" alt="Miele" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'><span class="brand-logo-fallback" style="display:none">M</span></span>
         <div class="brand-full-name">Miele</div>
         <div class="brand-full-origin">Germany</div>
         <div class="brand-appliances">
@@ -329,10 +305,20 @@
           <span class="brand-appliance-tag">Dishwasher</span>
           <span class="brand-appliance-tag">Oven</span>
         </div>
-      </div>
-
-      <div class="brand-full-card" id="samsung">
-        <span class="brand-full-flag"><img src="images/logos/samsung.svg" alt="Samsung" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">S</span></span>
+      </a>
+      <a class="brand-full-card" href="panasonic.html">
+        <span class="brand-full-flag"><img src="images/logos/panasonic.svg" alt="Panasonic" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'><span class="brand-logo-fallback" style="display:none">P</span></span>
+        <div class="brand-full-name">Panasonic</div>
+        <div class="brand-full-origin">Japan</div>
+        <div class="brand-appliances">
+          <span class="brand-appliance-tag">Refrigerator</span>
+          <span class="brand-appliance-tag">Washing Machine</span>
+          <span class="brand-appliance-tag">Microwave</span>
+          <span class="brand-appliance-tag">Air Conditioner</span>
+        </div>
+      </a>
+      <a class="brand-full-card" href="samsung.html">
+        <span class="brand-full-flag"><img src="images/logos/samsung.svg" alt="Samsung" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'><span class="brand-logo-fallback" style="display:none">S</span></span>
         <div class="brand-full-name">Samsung</div>
         <div class="brand-full-origin">South Korea</div>
         <div class="brand-appliances">
@@ -341,20 +327,9 @@
           <span class="brand-appliance-tag">Dryer</span>
           <span class="brand-appliance-tag">Oven</span>
         </div>
-      </div>
-      <div class="brand-full-card" id="sharp">
-        <span class="brand-full-flag"><img src="images/logos/sharp.svg" alt="Sharp" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">S</span></span>
-        <div class="brand-full-name">Sharp</div>
-        <div class="brand-full-origin">Japan</div>
-        <div class="brand-appliances">
-          <span class="brand-appliance-tag">Refrigerator</span>
-          <span class="brand-appliance-tag">Washing Machine</span>
-          <span class="brand-appliance-tag">Oven</span>
-          <span class="brand-appliance-tag">Freezer</span>
-        </div>
-      </div>
-      <div class="brand-full-card" id="siemens">
-        <span class="brand-full-flag"><img src="images/logos/siemens.svg" alt="Siemens" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">S</span></span>
+      </a>
+      <a class="brand-full-card" href="siemens.html">
+        <span class="brand-full-flag"><img src="images/logos/siemens.svg" alt="Siemens" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'><span class="brand-logo-fallback" style="display:none">S</span></span>
         <div class="brand-full-name">Siemens</div>
         <div class="brand-full-origin">Germany</div>
         <div class="brand-appliances">
@@ -363,31 +338,31 @@
           <span class="brand-appliance-tag">Oven</span>
           <span class="brand-appliance-tag">Dishwasher</span>
         </div>
-      </div>
-      <div class="brand-full-card" id="super-general">
-        <span class="brand-full-flag"><img src="images/logos/super-general.svg" alt="Super General" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">S</span></span>
-        <div class="brand-full-name">Super General</div>
-        <div class="brand-full-origin">UAE</div>
-        <div class="brand-appliances">
-          <span class="brand-appliance-tag">Refrigerator</span>
-          <span class="brand-appliance-tag">Washing Machine</span>
-          <span class="brand-appliance-tag">Gas Stove</span>
-          <span class="brand-appliance-tag">Freezer</span>
-        </div>
-      </div>
-      <div class="brand-full-card" id="teka">
-        <span class="brand-full-flag"><img src="images/logos/teka.svg" alt="TEKA" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">T</span></span>
+      </a>
+      <a class="brand-full-card" href="teka.html">
+        <span class="brand-full-flag"><img src="images/logos/teka.svg" alt="TEKA" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'><span class="brand-logo-fallback" style="display:none">T</span></span>
         <div class="brand-full-name">TEKA</div>
         <div class="brand-full-origin">Spain</div>
         <div class="brand-appliances">
           <span class="brand-appliance-tag">Oven</span>
           <span class="brand-appliance-tag">Gas Stove</span>
           <span class="brand-appliance-tag">Dishwasher</span>
-          <span class="brand-appliance-tag">Refrigerator</span>
+          <span class="brand-appliance-tag">Cooker Hood</span>
         </div>
-      </div>
-      <div class="brand-full-card" id="whirlpool">
-        <span class="brand-full-flag"><img src="images/logos/whirlpool.svg" alt="Whirlpool" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">W</span></span>
+      </a>
+      <a class="brand-full-card" href="toshiba.html">
+        <span class="brand-full-flag"><img src="images/logos/toshiba.svg" alt="Toshiba" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'><span class="brand-logo-fallback" style="display:none">T</span></span>
+        <div class="brand-full-name">Toshiba</div>
+        <div class="brand-full-origin">Japan</div>
+        <div class="brand-appliances">
+          <span class="brand-appliance-tag">Refrigerator</span>
+          <span class="brand-appliance-tag">Washing Machine</span>
+          <span class="brand-appliance-tag">Microwave</span>
+          <span class="brand-appliance-tag">Air Conditioner</span>
+        </div>
+      </a>
+      <a class="brand-full-card" href="whirlpool.html">
+        <span class="brand-full-flag"><img src="images/logos/whirlpool.svg" alt="Whirlpool" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'><span class="brand-logo-fallback" style="display:none">W</span></span>
         <div class="brand-full-name">Whirlpool</div>
         <div class="brand-full-origin">USA</div>
         <div class="brand-appliances">
@@ -396,7 +371,18 @@
           <span class="brand-appliance-tag">Dryer</span>
           <span class="brand-appliance-tag">Dishwasher</span>
         </div>
-      </div>
+      </a>
+      <a class="brand-full-card" href="zanussi.html">
+        <span class="brand-full-flag"><img src="images/logos/zanussi.svg" alt="Zanussi" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'><span class="brand-logo-fallback" style="display:none">Z</span></span>
+        <div class="brand-full-name">Zanussi</div>
+        <div class="brand-full-origin">Italy</div>
+        <div class="brand-appliances">
+          <span class="brand-appliance-tag">Washing Machine</span>
+          <span class="brand-appliance-tag">Dryer</span>
+          <span class="brand-appliance-tag">Dishwasher</span>
+          <span class="brand-appliance-tag">Refrigerator</span>
+        </div>
+      </a>
     </div>
   </div>
 </section>
@@ -424,16 +410,6 @@
     </div>
   </div>
 </section>
-
-<!-- Brand Logo Modal -->
-<div class="brand-modal" id="brandModal">
-  <div class="brand-modal-content">
-    <button class="brand-modal-close" id="brandModalClose">&times;</button>
-    <div id="brandModalLogo"></div>
-    <h3 id="brandModalName"></h3>
-    <p id="brandModalOrigin"></p>
-  </div>
-</div>
 
 </main>
 
@@ -517,57 +493,6 @@
     });
   }, { threshold: 0.1 });
   document.querySelectorAll('.brand-full-card').forEach(card => { card.style.opacity = '0'; observer.observe(card); });
-
-  // Brand modal
-  const brandModal = document.getElementById('brandModal');
-  const brandModalClose = document.getElementById('brandModalClose');
-  const brandModalLogo = document.getElementById('brandModalLogo');
-  const brandModalName = document.getElementById('brandModalName');
-  const brandModalOrigin = document.getElementById('brandModalOrigin');
-
-  document.querySelectorAll('.brand-full-card').forEach(card => {
-    card.addEventListener('click', () => {
-      const logo = card.querySelector('.brand-full-flag img');
-      const fallback = card.querySelector('.brand-logo-fallback');
-      const name = card.querySelector('.brand-full-name').textContent;
-      const origin = card.querySelector('.brand-full-origin').textContent;
-
-      brandModalLogo.innerHTML = '';
-      if (logo && logo.src && logo.style.display !== 'none') {
-        const img = document.createElement('img');
-        img.src = logo.src;
-        img.alt = name;
-        brandModalLogo.appendChild(img);
-      } else if (fallback && fallback.style.display !== 'none') {
-        const span = document.createElement('span');
-        span.style.cssText = 'font-size:72px;font-weight:800;color:var(--text-bright);opacity:0.4;display:block;margin-bottom:20px;';
-        span.textContent = fallback.textContent;
-        brandModalLogo.appendChild(span);
-      } else {
-        // fallback if both hidden
-        const span = document.createElement('span');
-        span.style.cssText = 'font-size:72px;font-weight:800;color:var(--text-bright);opacity:0.4;display:block;margin-bottom:20px;';
-        span.textContent = name.charAt(0);
-        brandModalLogo.appendChild(span);
-      }
-      brandModalName.textContent = name;
-      brandModalOrigin.textContent = origin;
-      brandModal.classList.add('open');
-      document.body.style.overflow = 'hidden';
-    });
-  });
-
-  brandModalClose.addEventListener('click', () => {
-    brandModal.classList.remove('open');
-    document.body.style.overflow = '';
-  });
-
-  brandModal.addEventListener('click', (e) => {
-    if (e.target === brandModal) {
-      brandModal.classList.remove('open');
-      document.body.style.overflow = '';
-    }
-  });
 </script>
 
 </body>

@@ -69,6 +69,8 @@
       .why-desc { font-size: 13px !important; }
       .brand-logo-card { padding: 18px 12px !important; min-height: 64px !important; font-size: 13px !important; }
       .brand-logo-card .brand-flag { font-size: 16px !important; }
+      .brand-logo-card .brand-flag img { max-height: 24px !important; max-width: 80px !important; }
+      .brand-logo-card .brand-logo-fallback { font-size: 13px !important; }
       .testimonial-text { font-size: 14px !important; }
       .testimonial-avatar { width: 40px !important; height: 40px !important; font-size: 14px !important; }
       .testimonial-name { font-size: 14px !important; }
@@ -103,6 +105,8 @@
       .why-desc { font-size: 12px !important; }
       .brand-logo-card { padding: 14px 10px !important; min-height: 56px !important; font-size: 12px !important; gap: 4px !important; }
       .brand-logo-card .brand-flag { font-size: 14px !important; }
+      .brand-logo-card .brand-flag img { max-height: 20px !important; max-width: 70px !important; }
+      .brand-logo-card .brand-logo-fallback { font-size: 12px !important; }
       .testimonial-card { padding: 16px !important; }
       .testimonial-stars i { font-size: 12px !important; }
       .testimonial-text { font-size: 13px !important; }
@@ -177,26 +181,39 @@
           <div class="nav-item">
             <a href="services.html" class="nav-link">Services <i class="fas fa-chevron-down"
                 style="font-size:10px"></i></a>
-            <div class="dropdown-menu">
-              <a href="services.html#refrigerator"><i class="fas fa-snowflake"></i> &nbsp;Refrigerator</a>
-              <a href="services.html#washing-machine"><i class="fas fa-tshirt"></i> &nbsp;Washing Machine</a>
-              <a href="services.html#dryer"><i class="fas fa-wind"></i> &nbsp;Dryer</a>
-              <a href="services.html#dishwasher"><i class="fas fa-soap"></i> &nbsp;Dishwasher</a>
-              <a href="services.html#oven"><i class="fas fa-fire"></i> &nbsp;Oven</a>
-              <a href="services.html#freezer"><i class="fas fa-thermometer-empty"></i> &nbsp;Freezer</a>
-              <a href="services.html#gas-stove"><i class="fas fa-fire-alt"></i> &nbsp;Gas Stove</a>
-              <a href="services.html#electric-stove"><i class="fas fa-bolt"></i> &nbsp;Electric Stove</a>
+                        <div class="dropdown-menu brands-dd">
+              <a href="aeg.html"><span class="dd-logo"><img src="images/logos/aeg.svg" alt="AEG" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">A</span></span><span class="dd-name">AEG</span></a>
+              <a href="beko.html"><span class="dd-logo"><img src="images/logos/beko.svg" alt="Beko" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">B</span></span><span class="dd-name">Beko</span></a>
+              <a href="bosch.html"><span class="dd-logo"><img src="images/logos/bosch.svg" alt="Bosch" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">B</span></span><span class="dd-name">Bosch</span></a>
+              <a href="candy.html"><span class="dd-logo"><img src="images/logos/candy.svg" alt="Candy" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">C</span></span><span class="dd-name">Candy</span></a>
+              <a href="daewoo.html"><span class="dd-logo"><img src="images/logos/daewoo.svg" alt="Daewoo" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">D</span></span><span class="dd-name">Daewoo</span></a>
+              <a href="electrolux.html"><span class="dd-logo"><img src="images/logos/electrolux.svg" alt="Electrolux" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">E</span></span><span class="dd-name">Electrolux</span></a>
+              <a href="gaggenau.html"><span class="dd-logo"><img src="images/logos/gaggenau.svg" alt="Gaggenau" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">G</span></span><span class="dd-name">Gaggenau</span></a>
+              <a href="gibson.html"><span class="dd-logo"><img src="images/logos/gibson.svg" alt="Gibson" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">G</span></span><span class="dd-name">Gibson</span></a>
+              <a href="hitachi.html"><span class="dd-logo"><img src="images/logos/hitachi.svg" alt="Hitachi" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">H</span></span><span class="dd-name">Hitachi</span></a>
+              <a href="indesit.html"><span class="dd-logo"><img src="images/logos/indesit.svg" alt="Indesit" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">I</span></span><span class="dd-name">Indesit</span></a>
+              <a href="lg.html"><span class="dd-logo"><img src="images/logos/lg.svg" alt="LG" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">L</span></span><span class="dd-name">LG</span></a>
+              <a href="maytag.html"><span class="dd-logo"><img src="images/logos/maytag.svg" alt="Maytag" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">M</span></span><span class="dd-name">Maytag</span></a>
+              <a href="miele.html"><span class="dd-logo"><img src="images/logos/miele.svg" alt="Miele" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">M</span></span><span class="dd-name">Miele</span></a>
+              <a href="panasonic.html"><span class="dd-logo"><img src="images/logos/panasonic.svg" alt="Panasonic" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">P</span></span><span class="dd-name">Panasonic</span></a>
+              <a href="samsung.html"><span class="dd-logo"><img src="images/logos/samsung.svg" alt="Samsung" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">S</span></span><span class="dd-name">Samsung</span></a>
+              <a href="siemens.html"><span class="dd-logo"><img src="images/logos/siemens.svg" alt="Siemens" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">S</span></span><span class="dd-name">Siemens</span></a>
+              <a href="teka.html"><span class="dd-logo"><img src="images/logos/teka.svg" alt="TEKA" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">T</span></span><span class="dd-name">TEKA</span></a>
+              <a href="toshiba.html"><span class="dd-logo"><img src="images/logos/toshiba.svg" alt="Toshiba" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">T</span></span><span class="dd-name">Toshiba</span></a>
+              <a href="whirlpool.html"><span class="dd-logo"><img src="images/logos/whirlpool.svg" alt="Whirlpool" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">W</span></span><span class="dd-name">Whirlpool</span></a>
+              <a href="zanussi.html"><span class="dd-logo"><img src="images/logos/zanussi.svg" alt="Zanussi" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">Z</span></span><span class="dd-name">Zanussi</span></a>
+              <a href="brands.html" class="dd-all"><i class="fas fa-th-large"></i> View All Brands</a>
             </div>
           </div>
           <div class="nav-item">
             <a href="brands.html" class="nav-link">Brands <i class="fas fa-chevron-down" style="font-size:10px"></i></a>
             <div class="dropdown-menu">
-              <a href="brands.html#bosch">Bosch</a>
-              <a href="brands.html#siemens">Siemens</a>
-              <a href="brands.html#miele">Miele</a>
-              <a href="brands.html#lg">LG</a>
-              <a href="brands.html#samsung">Samsung</a>
-              <a href="brands.html#whirlpool">Whirlpool</a>
+              <a href="bosch.html">Bosch</a>
+              <a href="siemens.html">Siemens</a>
+              <a href="miele.html">Miele</a>
+              <a href="lg.html">LG</a>
+              <a href="samsung.html">Samsung</a>
+              <a href="whirlpool.html">Whirlpool</a>
               <a href="brands.html">+ 14 More Brands</a>
             </div>
           </div>
@@ -556,46 +573,31 @@
           worldwide</p>
       </div>
       <div class="brands-logos">
-        <div class="brand-logo-card" onclick="location.href='brands.html#bosch'"><span class="brand-flag">🇩🇪</span>
-          Bosch</div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#siemens'"><span class="brand-flag">🇩🇪</span>
-          Siemens</div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#miele'"><span class="brand-flag">🇩🇪</span>
-          Miele</div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#lg'"><span class="brand-flag">🇰🇷</span> LG
-        </div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#samsung'"><span class="brand-flag">🇰🇷</span>
-          Samsung</div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#whirlpool'"><span
-            class="brand-flag">🇺🇸</span> Whirlpool</div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#indesit'"><span class="brand-flag">🇮🇹</span>
-          Indesit</div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#electrolux'"><span
-            class="brand-flag">🇸🇪</span> Electrolux</div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#aeg'"><span class="brand-flag">🇩🇪</span> AEG
-        </div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#candy'"><span class="brand-flag">🇮🇹</span>
-          Candy</div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#beko'"><span class="brand-flag">🇹🇷</span>
-          Beko</div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#teka'"><span class="brand-flag">🇪🇸</span>
-          Teka</div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#zanussi'"><span class="brand-flag">🇮🇹</span>
-          Zanussi</div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#maytag'"><span class="brand-flag">🇺🇸</span>
-          Maytag</div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#gaggenau'"><span class="brand-flag">🇩🇪</span>
-          Gaggenau</div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#hitachi'"><span class="brand-flag">🇯🇵</span>
-          Hitachi</div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#panasonic'"><span
-            class="brand-flag">🇯🇵</span> Panasonic</div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#toshiba'"><span class="brand-flag">🇯🇵</span>
-          Toshiba</div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#daewoo'"><span class="brand-flag">🇰🇷</span>
-          Daewoo</div>
-        <div class="brand-logo-card" onclick="location.href='brands.html#gibson'"><span class="brand-flag">🇺🇸</span>
-          Gibson</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='bosch.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/bosch.svg" alt="Bosch" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">B</span></span>Bosch</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='siemens.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/siemens.svg" alt="Siemens" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">S</span></span>Siemens</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='miele.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/miele.svg" alt="Miele" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">M</span></span>Miele</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='lg.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/lg.svg" alt="LG" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">L</span></span>LG</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='samsung.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/samsung.svg" alt="Samsung" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">S</span></span>Samsung</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='whirlpool.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/whirlpool.svg" alt="Whirlpool" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">W</span></span>Whirlpool</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='indesit.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/indesit.svg" alt="Indesit" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">I</span></span>Indesit</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='electrolux.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/electrolux.svg" alt="Electrolux" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">E</span></span>Electrolux</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='aeg.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/aeg.svg" alt="AEG" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">A</span></span>AEG</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='candy.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/candy.svg" alt="Candy" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">C</span></span>Candy</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='beko.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/beko.svg" alt="Beko" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">B</span></span>Beko</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='teka.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/teka.svg" alt="TEKA" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">T</span></span>TEKA</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='zanussi.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/zanussi.svg" alt="Zanussi" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">Z</span></span>Zanussi</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='maytag.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/maytag.svg" alt="Maytag" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">M</span></span>Maytag</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='gaggenau.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/gaggenau.svg" alt="Gaggenau" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">G</span></span>Gaggenau</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='hitachi.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/hitachi.svg" alt="Hitachi" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">H</span></span>Hitachi</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='panasonic.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/panasonic.svg" alt="Panasonic" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">P</span></span>Panasonic</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='toshiba.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/toshiba.svg" alt="Toshiba" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">T</span></span>Toshiba</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='daewoo.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/daewoo.svg" alt="Daewoo" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">D</span></span>Daewoo</div>
+        <div class="brand-logo-card brand-more" style="display:none" onclick="location.href='gibson.html'"><span class="brand-flag"><img class="brand-logo-img" src="images/logos/gibson.svg" alt="Gibson" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="brand-logo-fallback" style="display:none">G</span></span>Gibson</div>
+      </div>
+      <div class="brands-toggle-wrap" style="text-align:center;margin-top:36px">
+        <button type="button" class="btn btn-primary" id="brands-toggle" onclick="toggleBrands(this)">
+          <i class="fas fa-th-large"></i> Appliances Brand
+        </button>
       </div>
     </div>
   </section>
@@ -990,6 +992,26 @@
       const isOpen = item.classList.contains('open');
       document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
       if (!isOpen) item.classList.add('open');
+    }
+
+    // ========== BRANDS SHOW MORE ==========
+    function toggleBrands(btn) {
+      const more = document.querySelectorAll('.brand-logo-card.brand-more');
+      const isOpen = btn.dataset.open === 'true';
+      more.forEach((card, i) => {
+        if (isOpen) {
+          card.style.display = 'none';
+          card.style.animation = '';
+        } else {
+          card.style.display = '';
+          card.style.animation = 'fadeInUp 0.5s ease forwards';
+          card.style.animationDelay = (i * 0.03) + 's';
+        }
+      });
+      btn.dataset.open = isOpen ? 'false' : 'true';
+      btn.innerHTML = isOpen
+        ? '<i class="fas fa-th-large"></i> Appliances Brand'
+        : '<i class="fas fa-angle-up"></i> Show Less';
     }
 
     // ========== FORM SUBMIT ==========
